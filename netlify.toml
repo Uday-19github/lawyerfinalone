@@ -1,0 +1,13 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  VITE_FORMSPREE_CONTACT_URL = "https://formspree.io/f/xkoawlay"
+  VITE_FORMSPREE_CONSULTATION_URL = "https://formspree.io/f/xrevzwvw"
+  VITE_FORMSPREE_INTERNSHIP_URL = "https://formspree.io/f/mykayobl"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
