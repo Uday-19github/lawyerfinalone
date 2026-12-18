@@ -52,9 +52,7 @@ const Contact = () => {
             <h2 className="text-3xl mb-2">Get in Touch</h2>
             <div className="w-12 h-[2px] bg-gold mb-8" />
             <div className="space-y-6">
-              {firm.offices
-                .filter((office) => office.name !== 'Patna Office')
-                .map((office) => (
+              {firm.offices.map((office) => (
                 <ContactRow
                   key={office.name}
                   icon={MapPin}
@@ -64,7 +62,7 @@ const Contact = () => {
                 >
                   <p className="font-serif text-foreground/80 leading-relaxed">{office.address}</p>
                 </ContactRow>
-                ))}
+              ))}
               <ContactRow icon={Phone} label="Telephone" href={`tel:${firm.phoneRaw}`}>
                 <a href={`tel:${firm.phoneRaw}`} className="font-serif text-lg hover:text-gold-deep">{firm.phone}</a>
               </ContactRow>
